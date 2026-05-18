@@ -1,0 +1,1 @@
+# EF UI Updater\n\nHosts AppImage releases for the EV charging UI. Source code: https://github.com/PedroCripa/EF_UI\n
